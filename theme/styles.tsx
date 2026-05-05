@@ -103,6 +103,7 @@ export const calculatorStyles = StyleSheet.create({
     borderColor: "#424d42",
     flex: 1,
     flexDirection: "row",
+    // backgroundColor: "red",
   },
   params: {
     flex: 1,

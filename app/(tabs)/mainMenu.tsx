@@ -10,7 +10,7 @@ type MenuItem = {
 
 const mainMenuItems: MenuItem[] = [
   { id: "1", title: "Балістичний калькулятор", route: "/calculator" },
-  { id: "2", title: "Галерея пресетів", route: "/presets" },
+  { id: "2", title: "Пресети гвинтівок", route: "/presets" },
   { id: "3", title: "Налаштування", route: "/settings" },
   // { id: "4", title: "Вихід", route: "/exit" },
 ];
