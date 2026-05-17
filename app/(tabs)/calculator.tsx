@@ -113,7 +113,7 @@ export default function CalculatorScreen() {
     //rifle
     rifleName: "Гвинтівка без назви",
     cal: "308",
-    barrelLength: "21",
+    barrelLength: "20",
     cuttingStep: "10",
     cuttingSide: "Right",
 

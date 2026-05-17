@@ -81,8 +81,8 @@ export function calculateResults(params: CalcParams) {
 
   let t = 0;
 
-  while (coords.x < Distance) {
-    // викликаємо метод Рунге-Кутта доти, доки х кулі і дистанція не співпадуть
+  while (coords.x < Distance - 100) {
+    // викликаємо метод Рунге-Кутта доти, доки х кулі і дистанція не співпадуть, пристрілка гвинтівки на 100м
     const result = RungeKutta(
       coords.x,
       coords.y,
